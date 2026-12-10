@@ -1,35 +1,49 @@
+
 # Hi, I'm Franklyn Chigozirim Ngurukwem 👋
 
-### Junior Data Analyst | Computer Science Graduate
+### Junior Data Analyst | Python | SQL | Excel | Power BI
 
-I'm a Computer Science graduate with practical experience in data analytics, reporting and Python development. I enjoy working with data, finding patterns, solving problems and presenting insights that support better decisions.
+I'm a Computer Science graduate with a strong interest in data analytics and business intelligence. I enjoy working with data, cleaning datasets, investigating trends and turning analysis into findings that support better decisions.
 
-### 🛠️ Skills & Tools
+I have worked on practical projects involving retail sales, workforce performance, absenteeism and customer traffic analysis.
 
-- **Data Analysis:** Data Cleaning, Data Validation, Exploratory Data Analysis (EDA)
-- **Programming:** Python, Pandas, SQL
-- **Visualisation & Reporting:** Power BI, DAX, Excel, Power Query, Google Sheets
-- **Development & Tools:** Flask, REST APIs, Git and GitHub
+## 🛠️ Technical Skills
 
-### 📊 Featured Projects
+- **Data Analysis:** Python, Pandas, SQL, Excel
+- **Business Intelligence:** Power BI, Power Query, DAX
+- **Data Visualisation:** Power BI, Matplotlib
+- **Other Tools:** Git, GitHub, PostgreSQL, DuckDB
 
-**Mega Supermart – Workforce Analysis (Task 1)**  
-Workforce composition, employee patterns and absenteeism analysis.  
+## 📊 Featured Projects
+
+### 1. Mega Supermart – Workforce Performance & Absenteeism
+Analysed employee composition, attendance and absenteeism patterns using Python and data visualisation.
+
 [View Project](https://github.com/Fran-kly/mega-supermart-workforce-analysis)
 
-**Mega Supermart – Sales & Staffing Analysis (Task 2)**  
-Retail sales analysis, SQL queries, business metrics and Power BI dashboard.  
+### 2. Mega Supermart – Retail Sales & Staffing Efficiency
+Investigated retail sales, profitability, labour costs and staffing efficiency using SQL, Excel and Power BI.
+
 [View Project](https://github.com/Fran-kly/mega-supermart-sales-staffing)
 
-**Mega Supermart – Store Performance (Task 3)**  
-2024–2025 store performance comparison and customer traffic analysis. Collaborative RDAMP case study.  
+### 3. Mega Supermart – Store Performance & Customer Traffic
+Collaborated on a 2024–2025 retail analysis examining sales performance and the relationship between customer footfall and sales across three stores.
+
 [View Project](https://github.com/Fran-kly/mega-supermart-store-performance)
 
-### 🎓 Education
+## 🎓 Education
 
-B.Sc. Computer Science  
-Michael Okpara University of Agriculture, Umudike
+**B.Sc. Computer Science**  
+Michael Okpara University of Agriculture, Umudike  
+Second Class Upper Division (2:1)
 
-### 📫 Connect with me
+## 📜 Certifications
 
-- LinkedIn: https://www.linkedin.com/in/franklyn-ngurukwem 
+- Python Development – Synent Technologies
+- Soft Skills & Workplace Competency – Jobberman Nigeria
+- NSQ Level 3 – Frontend Web Development (CPN)
+- Industrial Training – Data Analysis, Octave Analytics
+
+## 📫 Connect With Me
+
+- GitHub: [@Fran-kly](https://github.com/Fran-kly)
